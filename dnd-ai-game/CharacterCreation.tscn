@@ -1,0 +1,147 @@
+[gd_scene load_steps=2 format=3 uid="uid://c6lprcyjrqw4g"]
+
+[ext_resource type="Script" path="res://CharacterCreation.gd" id="1_c21wo"]
+
+[node name="CharacterCreation" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_c21wo")
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer"]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="CenterContainer/VBoxContainer"]
+layout_mode = 2
+text = "Create Your Character"
+horizontal_alignment = 1
+
+[node name="DescriptionLabel" type="Label" parent="CenterContainer/VBoxContainer"]
+layout_mode = 2
+text = "Character Description (e.g., Wizard, Rogue)"
+
+[node name="DescriptionInput" type="LineEdit" parent="CenterContainer/VBoxContainer"]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+placeholder_text = "A grumpy wizard"
+
+[node name="TraitsLabel" type="Label" parent="CenterContainer/VBoxContainer"]
+layout_mode = 2
+text = "Traits (e.g., Brave, Cautious, Kleptomaniac)"
+
+[node name="TraitsInput" type="LineEdit" parent="CenterContainer/VBoxContainer"]
+layout_mode = 2
+placeholder_text = "Loves cheese, hates goblins"
+
+[node name="WorldThemeLabel" type="Label" parent="CenterContainer/VBoxContainer"]
+layout_mode = 2
+text = "World Theme (e.g., Medieval Fantasy, Steampunk, Post-Apocalyptic)"
+
+[node name="WorldThemeInput" type="LineEdit" parent="CenterContainer/VBoxContainer"]
+layout_mode = 2
+placeholder_text = "A medieval fantasy world with magic and dragons"
+
+[node name="HSeparator" type="HSeparator" parent="CenterContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="ManualStatsToggle" type="CheckBox" parent="CenterContainer/VBoxContainer"]
+layout_mode = 2
+text = "Set Attributes Manually"
+
+[node name="AttributesContainer" type="GridContainer" parent="CenterContainer/VBoxContainer"]
+visible = false
+layout_mode = 2
+columns = 2
+
+[node name="StrLabel" type="Label" parent="CenterContainer/VBoxContainer/AttributesContainer"]
+layout_mode = 2
+text = "Strength"
+
+[node name="StrSpinBox" type="SpinBox" parent="CenterContainer/VBoxContainer/AttributesContainer"]
+layout_mode = 2
+min_value = 1.0
+max_value = 20.0
+value = 10.0
+allow_greater = false
+allow_lesser = false
+
+[node name="DexLabel" type="Label" parent="CenterContainer/VBoxContainer/AttributesContainer"]
+layout_mode = 2
+text = "Dexterity"
+
+[node name="DexSpinBox" type="SpinBox" parent="CenterContainer/VBoxContainer/AttributesContainer"]
+layout_mode = 2
+min_value = 1.0
+max_value = 20.0
+value = 10.0
+allow_greater = false
+allow_lesser = false
+
+[node name="ConLabel" type="Label" parent="CenterContainer/VBoxContainer/AttributesContainer"]
+layout_mode = 2
+text = "Constitution"
+
+[node name="ConSpinBox" type="SpinBox" parent="CenterContainer/VBoxContainer/AttributesContainer"]
+layout_mode = 2
+min_value = 1.0
+max_value = 20.0
+value = 10.0
+allow_greater = false
+allow_lesser = false
+
+[node name="IntLabel" type="Label" parent="CenterContainer/VBoxContainer/AttributesContainer"]
+layout_mode = 2
+text = "Intelligence"
+
+[node name="IntSpinBox" type="SpinBox" parent="CenterContainer/VBoxContainer/AttributesContainer"]
+layout_mode = 2
+min_value = 1.0
+max_value = 20.0
+value = 10.0
+allow_greater = false
+allow_lesser = false
+
+[node name="WisLabel" type="Label" parent="CenterContainer/VBoxContainer/AttributesContainer"]
+layout_mode = 2
+text = "Wisdom"
+
+[node name="WisSpinBox" type="SpinBox" parent="CenterContainer/VBoxContainer/AttributesContainer"]
+layout_mode = 2
+min_value = 1.0
+max_value = 20.0
+value = 10.0
+allow_greater = false
+allow_lesser = false
+
+[node name="ChaLabel" type="Label" parent="CenterContainer/VBoxContainer/AttributesContainer"]
+layout_mode = 2
+text = "Charisma"
+
+[node name="ChaSpinBox" type="SpinBox" parent="CenterContainer/VBoxContainer/AttributesContainer"]
+layout_mode = 2
+min_value = 1.0
+max_value = 20.0
+value = 10.0
+allow_greater = false
+allow_lesser = false
+
+[node name="GenerateButton" type="Button" parent="CenterContainer/VBoxContainer"]
+layout_mode = 2
+text = "Generate Character" 

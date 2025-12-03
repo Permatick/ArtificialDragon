@@ -1,0 +1,53 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="DnD Ai Game"
+run/main_scene="res://Main.tscn"
+config/features=PackedStringArray("4.5", "Forward Plus")
+config/icon="res://icon.svg"
+
+[autoload]
+
+WorldGridInstance="*res://world_grid.tscn"
+TagResolver="*res://TagResolver.gd"
+Backend="*res://Backend.gd"
+ImageManager="*res://ImageManager.gd"
+WorldManager="*res://WorldManager.gd"
+MultiplayerManager="*res://MultiplayerManager.gd"
+SystemCoordinator="*res://SystemCoordinator.gd"
+CharacterSystem="*res://CharacterSystem.gd"
+InventorySystem="*res://InventorySystem.gd"
+SkillSystem="*res://SkillSystem.gd"
+MagicSystem="*res://MagicSystem.gd"
+CombatSystem="*res://CombatSystem.gd"
+QuestSystem="*res://QuestSystem.gd"
+DialogueSystem="*res://DialogueSystem.gd"
+CraftingSystem="*res://CraftingSystem.gd"
+EconomySystem="*res://EconomySystem.gd"
+ReputationSystem="*res://ReputationSystem.gd"
+TimeSystem="*res://TimeSystem.gd"
+WeatherSystem="*res://WeatherSystem.gd"
+SaveSystem="*res://SaveSystem.gd"
+AudioManager="*res://AudioManager.gd"
+SharedAssetManager="*res://SharedAssetManager.gd"
+EventSystem="*res://EventSystem.gd"
+InteractionSystem="*res://InteractionSystem.gd"
+EnemySystem="*res://EnemySystem.gd"
+SharedGridSystem="*res://SharedGridSystem.gd"
+
+[input]
+
+move_right={
+"deadzone": 0.5,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":68,"key_label":68,"unicode":0,"location":0,"echo":false,"script":null)
+]
+}

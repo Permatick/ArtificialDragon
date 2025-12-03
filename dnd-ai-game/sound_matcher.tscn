@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://dex7ksp114laa"]
+
+[ext_resource type="Script" uid="uid://cxwveh3el5eij" path="res://sound_matcher.gd" id="1_hkquo"]
+
+[node name="SoundMatcher" type="Node"]
+script = ExtResource("1_hkquo")

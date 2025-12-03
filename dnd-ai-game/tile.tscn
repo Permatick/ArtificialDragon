@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://wu2401hxy2jf"]
+
+[ext_resource type="Script" path="res://tile.gd" id="1_cqby0"]
+
+[node name="Tile" type="Node2D"]
+script = ExtResource("1_cqby0")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]

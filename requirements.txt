@@ -1,0 +1,6 @@
+python-dotenv
+flask
+flask_cors
+flask-limiter
+openai
+boto3

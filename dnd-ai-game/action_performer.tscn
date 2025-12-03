@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bdm7nglmpwuju"]
+
+[ext_resource type="Script" path="res://action_performer.gd" id="1_ht3tg"]
+
+[node name="ActionPerformer" type="Node"]
+script = ExtResource("1_ht3tg")

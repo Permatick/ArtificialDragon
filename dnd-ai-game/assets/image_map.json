@@ -1,0 +1,13 @@
+{
+    "comment": "Image map for the game. Maps descriptive tags to image resources.",
+    "info": "For dynamically generated images, use the prefix 'GENERATE_IMAGE:' followed by the prompt for DALL-E.",
+
+    "ground:grass": "res://assets/tiles/grass_placeholder.png",
+    "wall:brick": "res://assets/tiles/brick_placeholder.png",
+    "water:calm": "res://assets/tiles/water_placeholder.png",
+    "default:ground": "res://assets/tiles/default_ground_placeholder.png",
+
+    "feature:cyberpunk_dataspire_core": "GENERATE_IMAGE:A glowing cyberpunk dataspire core, intricate circuits, blue and purple neon, detailed, technological marvel",
+    "feature:dragon_cave_entrance": "GENERATE_IMAGE:A dark, ominous cave entrance with jagged rocks, hints of molten lava glow from within, medieval fantasy style",
+    "item:magic_portal": "GENERATE_IMAGE:A swirling portal of arcane energy, blues, purples, and greens, with ancient runes floating around its edge"
+} 

@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://dyhim3wkrl1v0"]
+
+[ext_resource type="Script" path="res://TagResolverGlobal.gd" id="1_klk2k"]
+
+[node name="TagResolver" type="Node"]
+script = ExtResource("1_klk2k")
